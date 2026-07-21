@@ -1,3 +1,4 @@
+"""CNN in TensorFlow to classify MNIST digits with high accuracy."""
 
 # Import TensorFlow and helper libraries
 import tensorflow as tf
